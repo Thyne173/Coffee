@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/FE/cafeManagerment-master/.angular/cache/14.2.13
+/FE/cafeManagerment-master/.vscode
